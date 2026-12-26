@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Your Wikipedia map</title>
+    <link rel="stylesheet" href="map.css" />
+  </head>
+  <body>
+    <main><canvas id="canvas"></canvas><div id="card" hidden></div><p id="empty" hidden></p></main>
+    <aside>
+      <h1>Your Wikipedia map</h1>
+      <p id="totals"></p>
+      <input id="search" type="search" placeholder="Find an article you've opened" list="titles" />
+      <datalist id="titles"></datalist>
+      <section><h2>Topics</h2><ol id="topics"></ol></section>
+      <section><h2>Connected groups</h2><ol id="clusters"></ol></section>
+      <section><h2>Recent</h2><ol id="recent"></ol></section>
+      <section id="unplaced-section" hidden><h2>Not on the map</h2><ol id="unplaced"></ol></section>
+      <footer>
+        <button id="fit">Show all</button>
+        <button id="export">Export</button>
+        <button id="import">Import</button>
+        <input id="file" type="file" accept="application/json" hidden />
+        <p id="message" role="status"></p>
+      </footer>
+    </aside>
+    <script type="module" src="map.js"></script>
+  </body>
+</html>

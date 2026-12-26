@@ -1,0 +1,6 @@
+mapbuild/data/
+node_modules/
+.venv/
+test-results/
+__pycache__/
+CURRENT_PLAN.md

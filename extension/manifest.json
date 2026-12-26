@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Wikimap",
+  "version": "0.1.0",
+  "description": "Lights up the Wikipedia articles you read on a map of all of Wikipedia. Everything stays on this computer.",
+  "minimum_chrome_version": "120",
+  "permissions": ["unlimitedStorage"],
+  "host_permissions": ["https://en.wikipedia.org/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "content_scripts": [
+    { "matches": ["https://en.wikipedia.org/*"], "js": ["content.js"], "run_at": "document_idle" }
+  ],
+  "action": { "default_title": "Open your Wikipedia map" }
+}

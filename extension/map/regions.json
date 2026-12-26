@@ -1,0 +1,278 @@
+[
+ {
+  "name": "Europe & world wars",
+  "color": "#e25a5a",
+  "x": 38290,
+  "y": 29331
+ },
+ {
+  "name": "Film & TV",
+  "color": "#5a82e2",
+  "x": 21756,
+  "y": 39003
+ },
+ {
+  "name": "American football & U.S. places",
+  "color": "#a9e25a",
+  "x": 30011,
+  "y": 47580
+ },
+ {
+  "name": "Football (soccer)",
+  "color": "#e25ad1",
+  "x": 55590,
+  "y": 38155
+ },
+ {
+  "name": "India",
+  "color": "#5ae2cb",
+  "x": 56119,
+  "y": 15733
+ },
+ {
+  "name": "Britain",
+  "color": "#e2a45a",
+  "x": 25955,
+  "y": 30678
+ },
+ {
+  "name": "U.S. politics & history",
+  "color": "#7c5ae2",
+  "x": 31839,
+  "y": 40179
+ },
+ {
+  "name": "Ships, aircraft & military",
+  "color": "#60e25a",
+  "x": 41710,
+  "y": 36319
+ },
+ {
+  "name": "Technology, math & business",
+  "color": "#e25a88",
+  "x": 25878,
+  "y": 21432
+ },
+ {
+  "name": "Animals & evolution",
+  "color": "#5aafe2",
+  "x": 37435,
+  "y": 13868
+ },
+ {
+  "name": "Physics, chemistry & Earth",
+  "color": "#d7e25a",
+  "x": 30926,
+  "y": 20300
+ },
+ {
+  "name": "Religion & the Middle East",
+  "color": "#c55ae2",
+  "x": 35503,
+  "y": 25703
+ },
+ {
+  "name": "Body, mind & health",
+  "color": "#5ae29e",
+  "x": 30239,
+  "y": 22377
+ },
+ {
+  "name": "Classic rock & pop",
+  "color": "#e2765a",
+  "x": 12437,
+  "y": 34400
+ },
+ {
+  "name": "Classic Hollywood & theater",
+  "color": "#5a66e2",
+  "x": 19443,
+  "y": 36852
+ },
+ {
+  "name": "Food & plants",
+  "color": "#8de25a",
+  "x": 34417,
+  "y": 18932
+ },
+ {
+  "name": "Pop & hip-hop",
+  "color": "#e25ab5",
+  "x": 13578,
+  "y": 38652
+ },
+ {
+  "name": "China & Southeast Asia",
+  "color": "#5adde2",
+  "x": 46385,
+  "y": 23201
+ },
+ {
+  "name": "Canada",
+  "color": "#e2c05a",
+  "x": 36833,
+  "y": 43392
+ },
+ {
+  "name": "Alternative rock & metal",
+  "color": "#985ae2",
+  "x": 8705,
+  "y": 30803
+ },
+ {
+  "name": "Latin America",
+  "color": "#5ae271",
+  "x": 42995,
+  "y": 32945
+ },
+ {
+  "name": "Africa & languages",
+  "color": "#e25a6c",
+  "x": 47030,
+  "y": 29419
+ },
+ {
+  "name": "Japan & anime",
+  "color": "#5a93e2",
+  "x": 19761,
+  "y": 45926
+ },
+ {
+  "name": "Roads & railways",
+  "color": "#bbe25a",
+  "x": 40547,
+  "y": 40640
+ },
+ {
+  "name": "Motorsport & cars",
+  "color": "#e25ae2",
+  "x": 47449,
+  "y": 44654
+ },
+ {
+  "name": "Video games & comics",
+  "color": "#5ae2ba",
+  "x": 17459,
+  "y": 44324
+ },
+ {
+  "name": "Islam, Iran & the Gulf",
+  "color": "#e2925a",
+  "x": 41976,
+  "y": 23804
+ },
+ {
+  "name": "Crime & guns",
+  "color": "#6b5ae2",
+  "x": 29736,
+  "y": 36602
+ },
+ {
+  "name": "Ancient world & fantasy",
+  "color": "#71e25a",
+  "x": 34457,
+  "y": 25202
+ },
+ {
+  "name": "Olympic sports",
+  "color": "#e25a99",
+  "x": 42212,
+  "y": 51798
+ },
+ {
+  "name": "Classical music & jazz",
+  "color": "#5ac1e2",
+  "x": 16654,
+  "y": 31221
+ },
+ {
+  "name": "Basketball",
+  "color": "#e2dc5a",
+  "x": 32163,
+  "y": 51188
+ },
+ {
+  "name": "Cities & buildings",
+  "color": "#b45ae2",
+  "x": 30759,
+  "y": 36858
+ },
+ {
+  "name": "Australia",
+  "color": "#5ae28d",
+  "x": 19376,
+  "y": 24856
+ },
+ {
+  "name": "New Zealand & the Pacific",
+  "color": "#e2655a",
+  "x": 18450,
+  "y": 20165
+ },
+ {
+  "name": "Wrestling & boxing",
+  "color": "#5a77e2",
+  "x": 24638,
+  "y": 54711
+ },
+ {
+  "name": "Philippines & pageants",
+  "color": "#9fe25a",
+  "x": 45157,
+  "y": 14311
+ },
+ {
+  "name": "Korea",
+  "color": "#e25ac6",
+  "x": 11070,
+  "y": 17750
+ },
+ {
+  "name": "Malaysia, Singapore & Indonesia",
+  "color": "#5ae2d6",
+  "x": 50249,
+  "y": 25557
+ },
+ {
+  "name": "Ireland",
+  "color": "#e2ae5a",
+  "x": 24674,
+  "y": 27574
+ },
+ {
+  "name": "Eurovision & German pop",
+  "color": "#875ae2",
+  "x": 15365,
+  "y": 27179
+ },
+ {
+  "name": "Spain",
+  "color": "#5ae25f",
+  "x": 37774,
+  "y": 28721
+ },
+ {
+  "name": "Mountains & the American West",
+  "color": "#e25a7d",
+  "x": 34950,
+  "y": 39799
+ },
+ {
+  "name": "Cricket",
+  "color": "#5aa5e2",
+  "x": 52277,
+  "y": 11938
+ },
+ {
+  "name": "Country music",
+  "color": "#cce25a",
+  "x": 10008,
+  "y": 39075
+ },
+ {
+  "name": null,
+  "color": "#999999",
+  "x": 29761,
+  "y": 32167
+ }
+]

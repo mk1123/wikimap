@@ -1,0 +1,6 @@
+[project]
+name = "wikimap-mapbuild"
+version = "0.1.0"
+description = "Builds the article positions and background image used by the extension"
+requires-python = ">=3.12,<3.13"
+dependencies = ["polars", "numpy", "scipy", "scikit-learn", "umap-learn", "python-igraph", "leidenalg", "pillow"]
